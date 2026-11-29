@@ -3,6 +3,15 @@ entries:
   docs:
   - apiVersion: v2
     appVersion: latest
+    created: "2026-11-29T06:06:25.621880443Z"
+    digest: 32f10b84d3688a871df7541a691cb3b924640e8e1e39786b9d93c2cdf1890797
+    name: docs
+    type: application
+    urls:
+    - https://Crash--.github.io/docs/docs-6.1.1.tgz
+    version: 6.1.1
+  - apiVersion: v2
+    appVersion: latest
     created: "2026-10-26T12:59:07.255133961Z"
     digest: 0059fad17df641bd9287f1e10d2a4575ecb7659104df14a02fc309cc34757fbc
     name: docs
@@ -721,4 +730,4 @@ entries:
     urls:
     - https://suitenumerique.github.io/docs/docs-0.0.1.tgz
     version: 0.0.1
-generated: "2026-10-26T12:59:07.251504827Z"
+generated: "2026-11-29T06:06:25.618822408Z"
